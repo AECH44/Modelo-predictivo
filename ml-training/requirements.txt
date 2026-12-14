@@ -14,13 +14,13 @@
 #   scipy 1.18.1 · matplotlib 3.11.2
 
 # Machine Learning (mismas versiones que sirven el modelo)
-scikit-learn==1.9.1
+scikit-learn==1.10.0
 joblib==1.6.0
 scipy==1.18.1
 
 # Manipulacion de datos
-pandas==3.0.6
-numpy==2.5.4
+pandas==3.1.2
+numpy==2.5.5
 
 # Graficos del analisis (analyze_results.py)
 matplotlib==3.11.2
